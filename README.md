@@ -93,4 +93,4 @@ Abstract check: Cannot instantiate abstract class ReportExporter
 
 ## AI Usage Disclosure
 
-AI assistance (Gemini) was used to help troubleshoot PHP installation on Windows/PowerShell, organize the repository workflow, verify CLI outputs, and draft this `README.md`. All code was saved, executed locally with PHP 8.3.38, and pushed to GitHub.
+AI assistance (Gemini) was used to help troubleshoot PHP installation on Windows/PowerShell.
